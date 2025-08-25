@@ -1,0 +1,29 @@
+[
+  {
+    "icon": "",
+    "title": "My Website ✅",
+    "details": "Connecting you with the best resources and insights. Stay in touch with us for updates and support.",
+    "contact": {
+      "email": "vikashhanand@gmail.com",
+      "phone": "+91 7903221054"
+    },
+    "socialMedia": [
+      {
+        "platform": "Instagram",
+        "icon": "FaInstagram",
+        "link": "https://instagram.com/vikashhhanand"
+      },
+      {
+        "platform": "X",
+        "icon": "FaXTwitter",
+        "link": "https://x.com/vikashhanand"
+      },
+      {
+        "platform": "LinkedIn",
+        "icon": "FaLinkedin",
+        "link": "https://linkedin.com/in/vikashhanand"
+      }
+    ],
+    "copyright": "© 2025 My Website. All rights reserved."
+  }
+]
