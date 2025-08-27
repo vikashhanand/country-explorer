@@ -19,8 +19,8 @@ export const AboutFront = ()=>{
             {/* Right Side: Image */}
             <div className="order-2 md:order-2">
               <img
-                src="public/images/WhatsApp Image 2025-08-25 at 03.07.25_2501a5f0.jpg"
-                alt="Our Beauty"
+                src="/images/profile.jpg"
+                alt="My Profile"
                 className="w-full h-auto rounded shadow-lg"
               />
             </div>
